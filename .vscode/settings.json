@@ -3,5 +3,6 @@
 		"Denicola",
 		"Domenic",
 		"WHATWG"
-	]
+	],
+	"js/ts.experimental.useTsgo": true
 }

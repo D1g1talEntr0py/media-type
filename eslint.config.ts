@@ -1,20 +1,22 @@
+import './scripts/eslint-typescript6.ts';
 import eslint from '@eslint/js';
 import { defineConfig } from 'eslint/config';
 import jsdoc from 'eslint-plugin-jsdoc';
+import compat from 'eslint-plugin-compat';
 import tslint from 'typescript-eslint';
 
-export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**', '*.config.[tj]s' ] }, {
+export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**', '*.config.ts' ] }, {
 	extends: [
 		eslint.configs.recommended,
 		jsdoc.configs['flat/recommended-typescript'],
+		compat.configs['flat/recommended'],
 		...tslint.configs.recommended,
 		...tslint.configs.recommendedTypeChecked
 	],
-	plugins: { '@typescript-eslint': tslint.plugin, jsdoc },
 	languageOptions: {
 		parser: tslint.parser,
 		parserOptions: {
-			project: true,
+			projectService: true,
 			ecmaFeatures: {	impliedStrict: true	},
 			tsconfigRootDir: import.meta.dirname,
 			allowAutomaticSingleRunInference: true,
@@ -66,4 +68,7 @@ export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**
 			ignoreRestSiblings: true
 		}]
 	}
+}, {
+    ...tslint.configs.disableTypeChecked,
+    files: ['scripts/**/*.ts']
 });

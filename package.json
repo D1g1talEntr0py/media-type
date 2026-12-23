@@ -21,7 +21,7 @@
 	"engines": {
 		"node": ">=24.11.0"
 	},
-	"packageManager": "pnpm@12.4.1",
+	"packageManager": "pnpm@12.5.1",
 	"publishConfig": {
 		"registry": "https://registry.npmjs.org",
 		"access": "public"
@@ -52,20 +52,21 @@
 		"benchmark": "pnpm build && node --import ./benchmarks/cdn-preload.ts benchmarks/benchmark.ts && node --expose-gc benchmarks/memory.ts"
 	},
 	"devDependencies": {
-		"@d1g1tal/tsbuild": "^3.0.2",
+		"@d1g1tal/tsbuild": "^4.0.3",
 		"@eslint/js": "^10.0.1",
-		"@exodus/bytes": "^1.15.1",
-		"@types/node": "^26.5.1",
-		"@typescript/lib-dom": "npm:@types/web@^0.0.356",
-		"@typescript/native": "npm:typescript@^7.0.2",
-		"@vitest/coverage-v8": "5.0.0",
-		"@vitest/ui": "^5.0.0",
-		"eslint": "^10.10.0",
-		"eslint-plugin-jsdoc": "^64.3.10",
+		"@exodus/bytes": "^1.16.0",
+		"@types/node": "^26.6.12",
+		"@typescript/lib-dom": "npm:@types/web@^0.0.369",
+		"@vitest/coverage-v8": "5.1.2",
+		"@vitest/ui": "^5.1.2",
+		"eslint": "^10.17.0",
+		"eslint-plugin-compat": "^7.0.2",
+		"eslint-plugin-jsdoc": "^65.9.2",
 		"printable-string": "^0.3.0",
-		"typescript": "npm:@typescript/typescript6@^6.0.2",
-		"typescript-eslint": "^8.70.0",
-		"vitest": "^5.0.0"
+		"typescript": "^7.1.2",
+		"typescript-eslint": "^8.77.0",
+		"typescript6": "npm:@typescript/typescript6@^6.0.2",
+		"vitest": "^5.1.2"
 	},
 	"browserslist": [
 		"defaults and fully supports es6",

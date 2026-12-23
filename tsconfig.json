@@ -13,7 +13,7 @@
 		"noUncheckedIndexedAccess": true,
 		"resolveJsonModule": true,
 		"rootDir": "./src",
-		"lib": [ "esnext", "dom" ],
+		"lib": [ "ES2022", "DOM" ],
 		"module": "preserve"
 	},
 	"include": [ "./src" ]
